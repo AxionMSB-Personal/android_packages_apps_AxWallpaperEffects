@@ -326,23 +326,60 @@ class WeatherEngine(
         return when (type) {
             "rain" -> {
                 val config = RainEffectConfig(assets, density)
-                RainEffect(config, bitmap, bitmap, settingsIntensity, surfaceSize, executor)
+                RainEffect(
+                    config,
+                    bitmap,
+                    bitmap,
+                    settingsIntensity,
+                    surfaceSize,
+                    executor,
+                    isPanAndZoomInExtendedWallpaperEffectsEnabled = false,
+                )
             }
             "snow" -> {
                 val config = SnowEffectConfig(assets, density)
-                SnowEffect(config, bitmap, bitmap, settingsIntensity, surfaceSize, executor)
+                SnowEffect(
+                    config,
+                    bitmap,
+                    bitmap,
+                    settingsIntensity,
+                    surfaceSize,
+                    executor,
+                    isPanAndZoomInExtendedWallpaperEffectsEnabled = false,
+                )
             }
             "fog" -> {
                 val config = FogEffectConfig(assets, density)
-                FogEffect(config, bitmap, bitmap, settingsIntensity, surfaceSize)
+                FogEffect(
+                    config,
+                    bitmap,
+                    bitmap,
+                    settingsIntensity,
+                    surfaceSize,
+                    isPanAndZoomInExtendedWallpaperEffectsEnabled = false,
+                )
             }
             "clouds" -> {
                 val config = CloudsEffectConfig(assets, density)
-                CloudsEffect(config, bitmap, bitmap, settingsIntensity, surfaceSize)
+                CloudsEffect(
+                    config,
+                    bitmap,
+                    bitmap,
+                    settingsIntensity,
+                    surfaceSize,
+                    isPanAndZoomInExtendedWallpaperEffectsEnabled = false,
+                )
             }
             else -> {
                 val config = SunEffectConfig(assets, density)
-                SunEffect(config, bitmap, bitmap, settingsIntensity, surfaceSize)
+                SunEffect(
+                    config,
+                    bitmap,
+                    bitmap,
+                    settingsIntensity,
+                    surfaceSize,
+                    isPanAndZoomInExtendedWallpaperEffectsEnabled = false,
+                )
             }
         }
     }
